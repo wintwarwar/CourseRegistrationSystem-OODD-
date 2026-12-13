@@ -1,6 +1,6 @@
 # CourseRegistrationSystem-OODD
 A desktop-based University Course Registration System developed in Java using Swing and MySQL. The system provides separate interfaces for administrators, professors, and students to manage course registration and academic information.
-Features
+**Features**
 Administrator
 Confirm course registrations
 View student course registrations
@@ -26,7 +26,9 @@ GUI: Java Swing
 Database: MySQL
 Database Connectivity: JDBC
 IDE project format: Eclipse
-Project Structure
+
+**Project Structure**
+
 UniversityCourseRegistrationSystem/
 ├── src/
 │   ├── Home/
@@ -37,19 +39,22 @@ UniversityCourseRegistrationSystem/
 ├── bin/                 # Compiled class files (included in the project archive)
 ├── .classpath
 └── .project
+
 **Requirements**
 Before running the application, make sure you have:
 Java JDK installed
 MySQL Server installed and running
 MySQL Connector/J added to the project's build path
 An Eclipse IDE (or another Java IDE that supports Java projects)
-Database Configuration
+
+**Database Configuration**
 The application connects to a local MySQL database using the following connection settings in the Java source files:
 Database: University
 Host:     localhost
 Port:     3306
 Username: root
 Password: 1234
+
 **Important**: These are the connection values currently written in the project source code. Update the JDBC connection settings in the relevant Java files to match your own MySQL configuration. For a real deployment, do not keep database credentials hard-coded in source code.
 The provided project archive does not include a standalone SQL database script. You will need to create and populate the University database with the tables and fields expected by the application before running it.
 **How to Run**
